@@ -23,7 +23,9 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest]
-        python: ["3.10", "3.11", "3.12", "3.13"]
+        # Python 3.10 left the matrix at its end of life (October 2026): its last fixed releases of pillow and
+        # filelock are vulnerable and no fix supports it, so the factory template now requires Python 3.11.
+        python: ["3.11", "3.12", "3.13"]
     env:
       # gitleaks runs in its own job below with the official action.
       FABRICA_ALLOW_MISSING_GITLEAKS: "1"
