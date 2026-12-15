@@ -7,7 +7,7 @@ one pull request per repository.
 
 | Workflow | For | Jobs |
 | --- | --- | --- |
-| `python.yml` | Python libraries | local gates on Linux and Windows, Python 3.10-3.13; CI-only conformance tier with Semgrep CE and OSV-Scanner; gitleaks |
+| `python.yml` | Python libraries | local gates on Linux and Windows, Python 3.11-3.13; CI-only conformance tier with Semgrep CE and OSV-Scanner; gitleaks |
 | `typescript.yml` | TypeScript libraries | local gates; CI-only conformance tier with the scanners; gitleaks |
 | `go.yml` | Go libraries | local gates on Linux and Windows; CI-only conformance tier with the scanners; gitleaks |
 | `webapp.yml` | Vite + React web apps | local gates, including Playwright, axe and Lighthouse budgets; gitleaks |
